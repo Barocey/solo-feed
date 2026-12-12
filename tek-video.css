@@ -1,0 +1,44 @@
+/* Yalnızca ana sayfa (page-subtype="home"); arama, izleme ve abonelikler değişmez. */
+
+/* Üst çubuk 56px + kategori şeridi 56px = 112px */
+html:has(ytd-browse[page-subtype="home"]:not([hidden])) {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 112px;
+}
+
+/* YouTube'un overflow:hidden'ı kaydırma yapışmasını (scroll-snap) engelliyor */
+ytd-browse[page-subtype="home"] {
+  overflow: clip !important;
+}
+
+/* Her video bir ekran */
+ytd-browse[page-subtype="home"] ytd-rich-item-renderer {
+  box-sizing: border-box;
+  width: 100% !important;
+  height: calc(100vh - 112px);
+  margin: 0 !important;
+  padding-top: 12px;
+  overflow: hidden;
+  scroll-margin: 0 !important; /* YouTube'un kendi 112px'i bizimkiyle toplanıp videoyu kaydırıyor */
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+/* Başlığa 140px yer bırakıp kalan yüksekliğe sığan en büyük 16:9 kapak */
+ytd-browse[page-subtype="home"] ytd-rich-item-renderer > #content {
+  width: min(100%, calc((100vh - 252px) * 16 / 9));
+  margin: 0 auto !important;
+}
+
+/* Shorts ve haber rafları aynı anda birçok kapak gösteriyor */
+ytd-browse[page-subtype="home"] ytd-rich-section-renderer {
+  display: none !important;
+}
+
+/* Yapışma yüzünden yükleyici ekrana hiç girmiyor; son videonun arkasına al ki yeni videolar gelsin */
+ytd-browse[page-subtype="home"] ytd-rich-grid-renderer ytd-continuation-item-renderer {
+  position: relative;
+  top: -50vh;
+  visibility: hidden;
+  pointer-events: none;
+}

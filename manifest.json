@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Tek Video",
+  "version": "1.0",
+  "description": "YouTube ana sayfasında ekranda tek seferde yalnızca bir video gösterir.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["tek-video.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
