@@ -1,12 +1,16 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Tek Video",
+  "name": "Solo Feed",
   "version": "1.0",
-  "description": "YouTube ana sayfasında ekranda tek seferde yalnızca bir video gösterir.",
+  "description": "Shows one video at a time on the YouTube home page, so thumbnails stop competing for your attention.",
   "content_scripts": [
     {
-      "matches": ["https://www.youtube.com/*"],
-      "css": ["tek-video.css"],
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "css": [
+        "solo-feed.css"
+      ],
       "run_at": "document_start"
     }
   ]

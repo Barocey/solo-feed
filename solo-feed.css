@@ -1,17 +1,17 @@
-/* Yalnızca ana sayfa (page-subtype="home"); arama, izleme ve abonelikler değişmez. */
+/* Home page only (page-subtype="home"); search, watch and subscriptions are untouched. */
 
-/* Üst çubuk 56px + kategori şeridi 56px = 112px */
+/* 56px top bar + 56px category chips = 112px */
 html:has(ytd-browse[page-subtype="home"]:not([hidden])) {
   scroll-snap-type: y mandatory;
   scroll-padding-top: 112px;
 }
 
-/* YouTube'un overflow:hidden'ı kaydırma yapışmasını (scroll-snap) engelliyor */
+/* YouTube's overflow:hidden here breaks scroll snapping */
 ytd-browse[page-subtype="home"] {
   overflow: clip !important;
 }
 
-/* Her video bir ekran */
+/* One video per screen */
 ytd-browse[page-subtype="home"] ytd-rich-item-renderer {
   box-sizing: border-box;
   width: 100% !important;
@@ -19,23 +19,23 @@ ytd-browse[page-subtype="home"] ytd-rich-item-renderer {
   margin: 0 !important;
   padding-top: 12px;
   overflow: hidden;
-  scroll-margin: 0 !important; /* YouTube'un kendi 112px'i bizimkiyle toplanıp videoyu kaydırıyor */
+  scroll-margin: 0 !important; /* YouTube's own 112px would add to ours and offset the video */
   scroll-snap-align: start;
   scroll-snap-stop: always;
 }
 
-/* Başlığa 140px yer bırakıp kalan yüksekliğe sığan en büyük 16:9 kapak */
+/* Largest 16:9 thumbnail that still leaves 140px for the title */
 ytd-browse[page-subtype="home"] ytd-rich-item-renderer > #content {
   width: min(100%, calc((100vh - 252px) * 16 / 9));
   margin: 0 auto !important;
 }
 
-/* Shorts ve haber rafları aynı anda birçok kapak gösteriyor */
+/* Shorts and news shelves show many thumbnails at once */
 ytd-browse[page-subtype="home"] ytd-rich-section-renderer {
   display: none !important;
 }
 
-/* Yapışma yüzünden yükleyici ekrana hiç girmiyor; son videonun arkasına al ki yeni videolar gelsin */
+/* Snapping keeps the loader off screen; pull it behind the last video so more videos load */
 ytd-browse[page-subtype="home"] ytd-rich-grid-renderer ytd-continuation-item-renderer {
   position: relative;
   top: -50vh;

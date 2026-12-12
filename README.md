@@ -1,45 +1,45 @@
-# YouTube Tek Video
+# Solo Feed
 
-**YouTube ana sayfasında aynı anda sadece bir video gör.**
+English | [Türkçe](README.tr.md)
 
-*A tiny Chrome extension that shows one video at a time on the YouTube home page.*
+**See one video at a time on the YouTube home page.**
 
-Bir video izlemek için YouTube'a giriyorsun. Karşına on tane kapak çıkıyor, hepsi ilgini çekiyor, hepsini yeni sekmede açıyorsun. Bir saat sonra neden girdiğini hatırlamıyorsun.
+You open YouTube to watch one video. Ten thumbnails show up, all of them look interesting, and you open every one in a new tab. An hour later you can't remember why you came.
 
-Bu eklenti o kalabalığı kaldırıyor. Ana sayfada tek bir büyük video görüyorsun. Diğerini görmek için aşağı kaydırman gerekiyor, yani her seferinde tek bir karar veriyorsun: izleyecek miyim, geçecek miyim?
+Solo Feed clears that crowd. The home page shows a single large video, and you have to scroll to see the next one. So you make one small decision at a time: watch it, or move on?
 
-ADHD'si (DEHB) olanlar, dikkati kolay dağılanlar ve YouTube'da planladığından fazla vakit geçirenler düşünülerek yapıldı.
+Made with people with ADHD in mind, and anyone who gets distracted easily or spends more time on YouTube than they planned.
 
-## Ne yapıyor?
+## What it does
 
-- Ana sayfadaki her videoyu tek başına, ekranı dolduracak şekilde gösterir.
-- Her kaydırışta sıradaki videoya geçer, iki videonun arasında kalmaz.
-- Ana sayfadaki Shorts ve haber raflarını gizler.
-- Arama, video izleme ve abonelikler sayfalarına dokunmaz.
+- Shows each video on the home page by itself, filling the screen.
+- Moves to the next video with each scroll, without stopping between two.
+- Hides the Shorts and news shelves on the home page.
+- Leaves search, video and subscription pages alone.
 
-Reklamları engellemez.
+It does not block ads.
 
-## Kurulum
+## Install
 
-1. Bu sayfanın üstündeki yeşil **Code** düğmesine, sonra **Download ZIP**'e bas.
-2. İnen ZIP'i aç ve çıkan klasörü kalıcı bir yere koy. Chrome eklentiyi o klasörden çalıştırır; klasörü silersen veya taşırsan eklenti durur.
-3. Chrome'da `chrome://extensions` adresine git.
-4. Sağ üstten **Geliştirici modu**nu (Developer mode) aç.
-5. **Paketlenmemiş öğe yükle**ye (Load unpacked) bas ve klasörü seç. Yandaki "Pack extension" düğmesi değil.
-6. Açık YouTube sekmelerini yenile.
+1. Press the green **Code** button at the top of this page, then **Download ZIP**.
+2. Unzip it and put the folder somewhere permanent. Chrome runs the extension from that folder, so it stops working if you delete or move it.
+3. Go to `chrome://extensions` in Chrome.
+4. Turn on **Developer mode** in the top right.
+5. Press **Load unpacked** and choose the folder. Not the "Pack extension" button next to it.
+6. Refresh any open YouTube tabs.
 
-Kapatmak için aynı sayfadaki düğmeyi kullan.
+To turn it off, use the switch on the same page.
 
-## Gizlilik
+## Privacy
 
-Eklenti yalnızca bir stil dosyasından (CSS) oluşur. İçinde çalışan kod yoktur, veri toplamaz, hiçbir yere bir şey göndermez.
+The extension is a single stylesheet (CSS). It runs no scripts, collects no data and sends nothing anywhere.
 
-## Bilmen gerekenler
+## Good to know
 
-- Bu bir tedavi ya da tıbbi araç değildir, sadece ekranı sadeleştirir.
-- YouTube tasarımını değiştirirse eklenti bozulabilir. Öyle olursa **Issues** bölümünden haber ver.
-- YouTube veya Google ile bir bağlantısı yoktur.
+- This is not a treatment or a medical tool. It only makes the screen calmer.
+- If YouTube changes its design, the extension may break. If that happens, please open an issue.
+- Not affiliated with YouTube or Google.
 
-## Lisans
+## License
 
-[MIT](LICENSE): istediğin gibi kullan, değiştir, paylaş.
+[MIT](LICENSE): use it, change it, share it.
