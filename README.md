@@ -1,7 +1,5 @@
 # Solo Feed
 
-English | [Türkçe](README.tr.md)
-
 **See one video at a time on the YouTube home page.**
 
 You open YouTube to watch one video. Ten thumbnails show up, all of them look interesting, and you open every one in a new tab. An hour later you can't remember why you came.
