@@ -13,9 +13,8 @@ Made with people with ADHD in mind, and anyone who gets distracted easily or spe
 - Shows each video on the home page by itself, filling the screen.
 - Moves to the next video with each scroll, without stopping between two.
 - Hides the Shorts and news shelves on the home page.
-- Leaves search, video and subscription pages alone.
-
-It does not block ads.
+- Leaves the layout of search, video and subscription pages alone.
+- Hides ads on every YouTube page, and skips video ads: they are muted, jumped to the end, and Skip is pressed for you.
 
 ## Install
 
@@ -30,12 +29,12 @@ To turn it off, use the switch on the same page.
 
 ## Privacy
 
-The extension is a single stylesheet (CSS). It runs no scripts, collects no data and sends nothing anywhere.
+The extension is one stylesheet (CSS) and one small script that runs only on YouTube. It collects no data and sends nothing anywhere.
 
 ## Good to know
 
 - This is not a treatment or a medical tool. It only makes the screen calmer.
-- If YouTube changes its design, the extension may break. If that happens, please open an issue.
+- If YouTube changes its design, the extension or its ad skipping may break. If that happens, please open an issue.
 - Not affiliated with YouTube or Google.
 
 ## License
